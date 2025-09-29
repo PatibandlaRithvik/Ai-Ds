@@ -26,7 +26,7 @@ Ai&Ds-odyssey/
 │   │   ├── Ai & Ds.md
 │   │   ├── Index.md
 │   │   └── pi-po-best-practices.md
-│   └── Ai/                 
+│   └── Ai/
 │       ├── index.md
 │       ├── getting-started.md
 │       ├── advanced-configurations.md
@@ -86,7 +86,7 @@ The site automatically deploys to GitHub Pages when changes are pushed to the `m
 2. **Dependencies are installed** automatically
 3. **Site is built** using MkDocs
 4. **Content is deployed** to GitHub Pages
-5. **Site is live** at https://github.com/GunaSekhar8554/Sap-Odyssey
+5. **Site is live** at https://patibandlarithvik.github.io/Ai-Ds/
 
 ## 🎨 Customizations
 
