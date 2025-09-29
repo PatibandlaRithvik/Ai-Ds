@@ -1,14 +1,12 @@
-
-
-site_name: SAPOdyssey
-site_description: A comprehensive SAP knowledge hub featuring technical insights, integration expertise, and cross-technology explorations
-site_url: https://gunasekhar8554.github.io/Sap-Odyssey/
-repo_name: SAPOdyssey
-repo_url: https://github.com/GunaSekhar8554/Sap-Odyssey
+site_name: Ai&Ds Odyssey
+site_description: A comprehensive Ai & Ds knowledge hub featuring technical insights, integration expertise, and cross-technology explorations
+site_url: https://PatibandlaRithvik.github.io/Ai-Ds/
+repo_name: Ai&Ds
+repo_url: https://github.com/PatibandlaRithvik/Ai-Ds
 
 theme:
   name: material
-  custom_dir: overrides         # Update path as needed
+  custom_dir: overrides # Update path as needed
   icon:
     repo: fontawesome/brands/git-alt
 
@@ -51,33 +49,30 @@ theme:
     text: "Public Sans"
     code: "Roboto Mono"
 
-
 plugins:
   - search:
       separator: '[\s\u200b\-,:!=\[\]()"`/]+|\.(?!\d)|&[lg]t;'
   - tags
   - include-markdown
 
-
 nav:
   - Home: index.md
   - Blog:
-    - blog/index.md
-    - n8n Workflow Automation: AI/n8n.md
-  - AI: 
-    - AI/index.md
-    - n8n Workflow Automation: AI/n8n.md
+      - blog/index.md
+      - Netflix: blog/index.md
+  - AI:
+      - DiffuserModel: AI/DiffuserModel.md
 
 extra:
   social:
     - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/gunasekharreddy8554/
+      link: https://www.linkedin.com/in/rithvikpatibandla
       name: LinkedIn Profile
     - icon: fontawesome/brands/github
-      link: https://github.com/GunaSekhar8554
+      link: https://github.com/PatibandlaRithvik
       name: GitHub Profile
     - icon: fontawesome/solid/user-group
-      link: https://profile.sap.com/u/_GunaSekhar_
-      name: SAP Community Profile
+      link: https://huggingface.co/RithvikPatibandla_
+      name: Huggingface  Community Profile
 
-copyright: Copyright &copy; 2025 Guna Sekhar
+copyright: Copyright &copy; 2025 Rithvik Patibandla
